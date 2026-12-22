@@ -1,3 +1,0 @@
-# Staging version: do not index before business and policy review.
-User-agent: *
-Disallow: /
